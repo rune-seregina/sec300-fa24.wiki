@@ -1,3 +1,5 @@
+**2.1 // GET**
+ <br></br>
 **Deliverable-1: Screenshot of your application starting in Microsoft Edge.** <br></br>
 ![{87DEB564-F2A4-48E5-829D-175E3C7F9765}](https://github.com/user-attachments/assets/81343abc-f932-4d77-a4f4-b7e59f1feb8d)
 <br></br>
